@@ -1,3 +1,5 @@
+<img width="1010" height="966" alt="Kayıt 2026-06-19 120449" src="https://github.com/user-attachments/assets/643d7832-af56-42eb-8780-6ec5df48d09b" />
+
 # Unity - Olay Güdümlü (Event-Driven) UI Mimari Yönetimi
 
 Bu proje, Unity oyun motorunda arayüz elemanları (UI) ile oyun sistemleri (Ses, Oyun Mantığı vb.) arasındaki bağımlılığı sıfıra indiren (Decoupling) **Olay Güdümlü (Event-Driven) bir mimari prototiptir**. Projede tasarım deseni olarak **Observer (Gözlemci) Deseni** benimsenmiştir.
